@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Hành động",
+    "description": "Các trò chơi tập trung vào chiến đấu, phản xạ nhanh và thử thách kỹ năng người chơi.",
+    "totalGames": 5
+  },
+  {
+    "id": 2,
+    "name": "Nhập vai (RPG)",
+    "description": "Người chơi điều khiển nhân vật, phát triển kỹ năng và khám phá thế giới rộng lớn.",
+    "totalGames": 5
+  },
+  {
+    "id": 3,
+    "name": "Thể thao",
+    "description": "Mô phỏng các môn thể thao thực tế như bóng đá, bóng rổ, đua xe.",
+    "totalGames": 4
+  },
+  {
+    "id": 4,
+    "name": "Chiến lược",
+    "description": "Yêu cầu tư duy logic, lập kế hoạch và quản lý nguồn lực để giành chiến thắng.",
+    "totalGames": 4
+  },
+  {
+    "id": 5,
+    "name": "Kinh dị",
+    "description": "Mang đến trải nghiệm hồi hộp, căng thẳng với bầu không khí đáng sợ và bí ẩn.",
+    "totalGames": 2
+  }
+]
